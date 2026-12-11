@@ -5,9 +5,9 @@ import random
 import nltk
 import numpy as np
 from nltk.stem import WordNetLemmatizer
-from tensorflow.keras.layers import Dense, Activation, Dropout
-from tensorflow.keras.models import Sequential
-from tensorflow.keras.optimizers import SGD
+from keras.layers import Dense, Activation, Dropout
+from keras.models import Sequential
+from keras.optimizers import SGD
 
 lemmatizer = WordNetLemmatizer()
 
